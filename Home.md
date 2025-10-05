@@ -11,10 +11,21 @@ Welcome to the PA [Precision-Agriculture] Idea's wiki!
    -- Agri Cost reduction,
    -- Increase Profitability,
 
-3. Food production and management Objective >5
+3. Food production and management Objective >
   -- Data Driven Decision Making,
   -- Boost crops yields,
   -- Enhanced crop quality
 
-4. Societal Objective >
+4. PA - Techniques & Technologies >
+  -- GPS,
+  -- on-the-go sensors
+  -- Remote Sensing,
+  -- Yields Monitoring
+
+5. Data Analysis and Management >
+  -- GIS,
+  -- FMIS
+  -- AI/ML Algorithm Analyze
+
+6. Societal Objective >
    -- Ensure Food chain supply security.
